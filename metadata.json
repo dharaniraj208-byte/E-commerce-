@@ -1,0 +1,6 @@
+{
+  "name": "Atelier Nord",
+  "description": "Minimalist home goods, lighting, and desk objects online store with product management, cart, checkout, role-based admin console, and order tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
